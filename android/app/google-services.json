@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "515690565372",
+    "project_id": "episcope-app",
+    "storage_bucket": "episcope-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515690565372:android:d7117306d4bc8e66e7d179",
+        "android_client_info": {
+          "package_name": "com.example.episcope_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj9sB3Z0DgeozGbT1ZSJ7qQ8cSGpxByms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
